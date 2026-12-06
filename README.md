@@ -10,7 +10,7 @@
 
 ### 👨‍💻 Sobre Mim
 
-Graduando em **Engenharia da Computação** (5º período) pela Faculdade Matias Machline e formando no curso **Técnico em Desenvolvimento de Sistemas** (2026). Minha trajetória une o desenvolvimento de software e análise de dados à base prática em eletrônica digital, sistemas embarcados e automação industrial.
+Graduando em **Engenharia da Computação** (6º período) pela Faculdade Matias Machline e formando no curso **Técnico em Desenvolvimento de Sistemas** (2026). Minha trajetória une o desenvolvimento de software e análise de dados à base prática em eletrônica digital, sistemas embarcados e automação industrial.
 
 Trago também **5 anos de experiência profissional** (4 anos na operação logística portuária utilizando **TOTVS Protheus e TOTVS-RM**, somados a 1 ano de serviço na **Marinha do Brasil**), o que me garante forte disciplina operacional, visão de processos de negócio, organização documental e foco na resolução estruturada de problemas.
 
@@ -64,7 +64,7 @@ Trago também **5 anos de experiência profissional** (4 anos na operação log�
 
 ### 🎓 Formação Acadêmica
 
-* **Bacharelado em Engenharia da Computação** — *Faculdade Matias Machline* (5º Período | Previsão de conclusão: 2029)
+* **Bacharelado em Engenharia da Computação** — *Faculdade Matias Machline* (6º Período | Previsão de conclusão: 2029)
 * **Técnico em Desenvolvimento de Sistemas** — *Ecid-EAD / UNICORP Cursos e Consultoria Educacional* (Conclusão: 2026)
 
 ---
